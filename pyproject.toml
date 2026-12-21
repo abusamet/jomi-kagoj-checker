@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jomi-kagoj-checker"
+version = "0.1.0"
+description = "Offline consistency audit for Bangladesh plot/flat purchase documents: deed, khatian, mutation, dakhila, dag and road mismatches, EN/BN seller questions."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+requires-python = ">=3.9"
+keywords = ["bangladesh", "real-estate", "land", "khatian", "deed", "due-diligence"]
+
+[project.scripts]
+jomi-kagoj-checker = "jomi_kagoj_checker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
